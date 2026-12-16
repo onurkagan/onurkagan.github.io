@@ -20,13 +20,16 @@
 <body>
 <main>
 <h1>Skyrazor — Privacy Policy</h1>
-<p class="meta">Effective date: 29 November 2026 · App: Skyrazor, formerly By a Hair (com.onurkagan.byahair)</p>
+<p class="meta">Effective date: 17 December 2026 · App: Skyrazor, formerly By a Hair (com.onurkagan.byahair)</p>
 
 <p>Skyrazor (formerly By a Hair) is a wingsuit game made by Onur Kağan Aldemir, an independent developer ("we", "us").
 This policy explains what information the game uses, where it is stored and how you can delete it.
-In short: the game itself does not ask for or collect personal information and contains no
-analytics SDK. It offers optional rewarded ads from Google AdMob, which collects device and usage
-data to show them (see "Advertising" below). Online features (achievements, leaderboards, cloud
+In short: the game does not ask for your name, email or other personal information. To find out
+which levels are too hard and what to fix, it sends anonymous gameplay events to Google Analytics
+for Firebase, tied to a random ID for this installation (see "Analytics" below); you can turn this
+off in the settings. It also reads a few remote settings from Firebase Remote Config, such as
+switches that turn a new feature off (see "Remote settings"). It offers optional rewarded ads from Google AdMob, which collects device and
+usage data to show them (see "Advertising" below). Online features (achievements, leaderboards, cloud
 save, purchases) are provided by Google and, on iPhone, by Apple, under their own privacy policies.
 Purchases and fair play are covered by our <a href="https://onurkagan.github.io/skyrazor/terms/">Terms
 of Service</a>.</p>
@@ -60,6 +63,47 @@ Play Console. You can play without signing in to Play Games; the online features
 devices whose owners chose to share usage and diagnostics data with Google. These statistics do not
 identify you.</p>
 
+<h2 id="analytics">Analytics (Google Analytics for Firebase)</h2>
+<p>The game uses Google Analytics for Firebase to learn how it is played, so we can fix the levels
+players get stuck on, the places where runs end too often and the problems that make players leave.
+It receives:</p>
+<ul>
+  <li>gameplay events: a run started or ended (the level or mode, the line and weather, the score,
+    distance and time, where and why a run crashed), screens opened, rewarded ads offered and
+    watched, purchases made (the item, its price and currency: never payment details), and the
+    settings in use (controls, graphics quality, language);</li>
+  <li>where the game was installed from: the campaign tags of the Google Play link you installed it
+    from (for example "youtube" and a campaign name), which Google Play's Install Referrer gives the
+    game once, or "organic" for a search in Google Play;</li>
+  <li>an app instance ID: a random identifier made for this installation of the game. It is not
+    linked to your name, email, Google account or Play Games profile;</li>
+  <li>information Analytics collects by itself: when the game was first opened, sessions and the
+    time spent in the game, the app version, the device model, operating system, language and
+    screen size, and the country or region, which Google derives from your IP address (Google
+    Analytics does not store IP addresses).</li>
+</ul>
+<p>We have turned off the collection of the advertising ID by Analytics, and Analytics data is not
+used for advertising or shared with advertisers. We see only reports and anonymous totals in the
+Firebase console. Google processes this data for us under the
+<a href="https://firebase.google.com/support/privacy">Firebase privacy information</a> and the
+<a href="https://policies.google.com/privacy">Google Privacy Policy</a>. Analytics data is deleted
+automatically after 14 months.</p>
+<p><strong>Your choices.</strong> You can turn analytics off at any time in the game's Settings; the
+game then sends no more events. Where the law requires consent (the European Economic Area, the
+United Kingdom and Switzerland), analytics runs only if you agree in the consent form the game shows
+first, and you can change your choice in Settings &gt; PRIVACY CHOICES (AD PRIVACY in earlier versions).</p>
+
+<h2 id="remote">Remote settings (Firebase Remote Config)</h2>
+<p>The game asks Firebase Remote Config for a few settings, for example switches that turn off a new
+feature if it causes problems. To choose the values it sends back, Remote Config uses a Firebase
+installation ID: a random identifier made for this installation of the game. It is not linked to
+your name, email, Google account or Play Games profile. Remote Config receives no gameplay events,
+is not used for advertising, and we do not use its personalization feature. Firebase keeps the
+installation ID until we ask for it to be deleted; it is then removed from Google's systems within
+180 days. The game reads these settings in every country, also where analytics waits for your
+consent, because they keep the game working safely (our legitimate interest in turning off a
+feature that breaks). The ANALYTICS switch in Settings does not change this.</p>
+
 <h2 id="ads">Advertising (Google AdMob)</h2>
 <p>On Android the game offers optional rewarded ads: you choose to watch one, for example to
 continue after a crash, to refill your lives or to multiply the coins of a run, and the game gives
@@ -82,7 +126,7 @@ sites or apps that use its services</a>). We do not receive this data; we only s
 of ad views and earnings.</p>
 <p><strong>Your choices.</strong> In the European Economic Area, the United Kingdom and Switzerland
 (and wherever the law asks for it) the game first shows Google's consent form, and you can change your
-choice at any time in the game's Settings &gt; AD PRIVACY. Without consent to personalized ads, Google
+choice at any time in the game's Settings &gt; PRIVACY CHOICES (AD PRIVACY in earlier versions). Without consent to personalized ads, Google
 may still show non-personalized ads, which use only limited data. Everywhere, you can reset or delete
 your advertising ID, or opt out of ads personalization, in your phone's Settings &gt; Google &gt; Ads
 (or Settings &gt; Privacy &gt; Ads). The ads are limited to content suitable for a general audience
@@ -108,20 +152,21 @@ your phone's settings.</p>
 
 <h2>Permissions</h2>
 <ul>
-  <li>Internet and network state: for Play Games Services, purchases and ads.</li>
+  <li>Internet and network state: for Play Games Services, purchases, ads and analytics.</li>
   <li>Advertising ID (and Android's privacy-preserving ads permissions): added by Google's ads SDK to
     show and measure the rewarded ads, as described above.</li>
   <li>Notifications, and starting after the phone restarts: to show the reminders above, only if you
     allow them, and to keep them planned after a restart.</li>
   <li>Vibration: for haptic feedback, which you can turn off in the settings.</li>
   <li>Google Play Billing: for optional purchases.</li>
+  <li>Google Play Install Referrer: to read, once, which Google Play link the game was installed
+    from (see Analytics).</li>
 </ul>
 <p>The game does not ask for your location, contacts, camera, microphone, photos or files.</p>
 
 <h2>Tracking</h2>
-<p>Apart from the ads described above, the game uses no analytics SDK or tracking technology, and
-it does not track you across other companies' apps and websites. If we add an analytics service in
-the future, we will update this policy before that version is released.</p>
+<p>The game does not track you across other companies' apps and websites. Analytics (above) measures
+play in this game only, without the advertising ID, and is not linked to advertising.</p>
 
 <h2>Children</h2>
 <p>The game is not directed at children under 13, and we do not knowingly collect personal
@@ -136,13 +181,21 @@ information from children. The ads are not targeted at children.</p>
   <li>Advertising data: reset or delete your advertising ID in your phone's settings (see
     "Advertising"); for data Google holds, use your <a href="https://myaccount.google.com/">Google
     Account</a> or Google's privacy tools.</li>
+  <li>Remote settings: uninstalling and reinstalling the game makes a new Firebase installation ID,
+    and Firebase deletes an ID after a long time without use. To have one deleted sooner, write to
+    us (see "Contact").</li>
+  <li>Analytics data: turn analytics off in the game's Settings to stop sending it. What was sent is
+    deleted automatically after 14 months; clearing the game's app data starts a new app instance
+    ID, so nothing sent before is linked to you again.</li>
 </ul>
-<p>We do not run our own servers for the game and keep no copy of your data.</p>
+<p>We do not run our own servers for the game. Apart from the anonymous analytics reports above, we
+keep no copy of your data.</p>
 
 <h2>Your rights</h2>
 <p>Depending on where you live (for example under the GDPR in the European Union and the United
 Kingdom, or the KVKK in Türkiye), you may have the right to access, correct or delete your personal
-data and to object to its use. We hold no personal data about you. For data held by Google or Apple,
+data and to object to its use. We hold no personal data about you: analytics data is tied only to a
+random app instance ID, not to who you are. For data held by Google or Apple,
 use the tools above or contact them directly. You are welcome to contact us with any question or
 request.</p>
 
